@@ -1,0 +1,9 @@
+[
+  {
+    "user": "accounts",
+    "session": "B",
+    "prior_failures": 3,
+    "destination": "copy@example.net",
+    "subsequent_bytes": 1800000000
+  }
+]

@@ -1,0 +1,8 @@
+utc,user,ip,city,session,event,target,bytes
+2026-12-01T08:42:00Z,accounts,192.0.2.10,London,A,success,,0
+2026-12-01T09:08:00Z,accounts,203.0.113.7,Amsterdam,,failure,,0
+2026-12-01T09:09:00Z,accounts,203.0.113.7,Amsterdam,,failure,,0
+2026-12-01T09:11:00Z,accounts,203.0.113.7,Amsterdam,,failure,,0
+2026-12-01T09:14:00Z,accounts,203.0.113.7,Amsterdam,B,success,,0
+2026-12-01T09:17:00Z,accounts,203.0.113.7,Amsterdam,B,forward,copy@example.net,0
+2026-12-01T09:21:00Z,accounts,203.0.113.7,Amsterdam,B,download,,1800000000
